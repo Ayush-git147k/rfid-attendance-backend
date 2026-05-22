@@ -1,0 +1,21 @@
+sample data.py
+.si.json
+
+# --- Virtual Environment ---
+env/
+venv/
+ENV/
+*.env
+
+# --- Python Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Local Exhibition Database ---
+# Un-comment the line below if you do NOT want your local data.db uploaded to GitHub/Heroku
+# data.db
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
